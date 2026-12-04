@@ -238,8 +238,8 @@ I use AI in this project for this following step.
 * Start the project to make the display work
 * Display a sketch of the energy bar to understand how it work.
 * Helping with optimization to use less RAM and make the refresh quicker.
-* Helping cleaning up the code and make easier to read and understand. Basically Code reviewing and second idea.
-* The setup page/website. (The project was a personal project and i decide to make something easier for people to setup.)
+* Helping cleaning up the code and make easier to read and understand. Basically Code reviewing and second point of view.
+* The setup page/website. (The project was a personal project and i decide to make something quick to make setup easier for people who don't know programming.)
 * Helping writing the docs on GitHub (Here).
 * Debugging
 
