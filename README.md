@@ -67,6 +67,7 @@ There are different versions of the Torn Dashboard, each designed for different 
 | electrical wires                 | For connections                           | [Aliexpress](https://www.aliexpress.com/item/1005005450270866.html "ESP32-S3 R16N8 (Wroom 1)") |
 | Jumper wires (Dupont wire)       | For easier testing (Optionnal)            | [Aliexpress](https://www.aliexpress.com/item/1005003219096948.html "ESP32-S3 R16N8 (Wroom 1)") |
 | Black Rubber Strip 2mm x 10mm    | To stop the case sliding (Optionnal)      | [Aliexpress](https://www.aliexpress.com/item/1005003718625323.html "Black Rubber Strip 2mm x 10mm") |
+
 ⚠️ **Warning:**
  **I got the display few years ago. Because its kinda old, it may be a other chip inside (Other than ILI9341). You may encounter some issue. If its the case contact me or make a Issues in Github and let me know. I will try to make a version for your display if possible.**
 
