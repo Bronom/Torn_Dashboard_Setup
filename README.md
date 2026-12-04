@@ -12,6 +12,7 @@
   The device connects to the <b>Torn API</b> and displays your in-game stats on a dedicated screen.<br><br>
 
   ⚠️ <b>Important:</b> The ESP32 only supports <b>2.4GHz WiFi networks</b>.<br><br>
+  ⚠️ <b>Important:</b> I found those display (2.4 & 4 Inch) can have different driver.</b><br>Verify for the right driver in the version hardware section.<br>
 
   <h3>🚀 Features</h3>
   • Displays Torn player information on a TFT screen<br>
@@ -63,9 +64,9 @@ There are different versions of the Torn Dashboard, each designed for different 
 | ESP32-32D / ESP32-WROOM-DA       | Main microcontroller                      | [Aliexpress](https://www.aliexpress.com/item/1005006336964908.html "ESP32-S3 R16N8 (Wroom 1)") |
 | 2.8" SPI TFT LCD Touch (ILI9341) | Display                                   | [Aliexpress](https://www.aliexpress.com/item/33015586094.html "2.8 inch with touch") |
 | ESP32 Breakout Board             | Recommended for easier wiring (Optionnal) | [Aliexpress](https://www.aliexpress.com/item/1005006336964908.html "Breakout Board") |
-| electrical wires                 | For connections                           | [Aliexpress](https://www.aliexpress.com/item/1005007319706057.html "ESP32-S3 R16N8 (Wroom 1)") |
-| Jumper wires (Dupont wire)       | For easier testing (Optionnal)            | [Aliexpress](https://www.aliexpress.com/item/1005007319706057.html "ESP32-S3 R16N8 (Wroom 1)") |
-| Black Rubber Strip 2mm x 10mm    | To stop the case sliding (Optionnal)     | [Aliexpress](https://www.aliexpress.com/item/1005003718625323.html "Black Rubber Strip 2mm x 10mm") |
+| electrical wires                 | For connections                           | [Aliexpress](https://www.aliexpress.com/item/1005005450270866.html "ESP32-S3 R16N8 (Wroom 1)") |
+| Jumper wires (Dupont wire)       | For easier testing (Optionnal)            | [Aliexpress](https://www.aliexpress.com/item/1005003219096948.html "ESP32-S3 R16N8 (Wroom 1)") |
+| Black Rubber Strip 2mm x 10mm    | To stop the case sliding (Optionnal)      | [Aliexpress](https://www.aliexpress.com/item/1005003718625323.html "Black Rubber Strip 2mm x 10mm") |
 ⚠️ **Warning:**
  **I got the display few years ago. Because its kinda old, it may be a other chip inside (Other than ILI9341). You may encounter some issue. If its the case contact me or make a Issues in Github and let me know. I will try to make a version for your display if possible.**
 
@@ -130,7 +131,7 @@ For a larger screen, the **4-inch TFT version** offers more space for displaying
 | ESP32 Breakout Board             | Recommended for easier wiring (Optionnal) | [Aliexpress](https://www.aliexpress.com/item/1005008750977454.html "ESP32 Breakout Board") |
 | electrical wires                 | For connections                           | [Aliexpress](https://www.aliexpress.com/item/1005005450270866.html "Boxed 1, 24AWG 20m x5 rolls, 1 box") |
 | Jumper wires (Dupont wire)       | For easier testing (Optionnal)            | [Aliexpress](https://www.aliexpress.com/item/1005003219096948.html "3 x 40pin Ribbon Kit 10cm") |
-| Black Rubber Strip 2mm x 10mm    | To stop the case sliding (Optionnal)     | [Aliexpress](https://www.aliexpress.com/item/1005003718625323.html "Black Rubber Strip 2mm x 10mm") |
+| Black Rubber Strip 2mm x 10mm    | To stop the case sliding (Optionnal)      | [Aliexpress](https://www.aliexpress.com/item/1005003718625323.html "Black Rubber Strip 2mm x 10mm") |
 
 3D Printed Case : Check In the file list.
 
@@ -187,8 +188,8 @@ The **E-Ink version** is designed for a low-power, always-on display where you d
 | ------------------------------------------------------------------------------------------------- | ----------------------------------------------------------- | ---- |
 | Lilygo T5 2.13 Inch E-ink (With on board chip. Micro USB Version) (I used the GDEM0213B74 CH9102) | Main microcontroller                                        | [Aliexpress](https://www.aliexpress.com/item/32869729970.html "Lilygo T5 2.13 Inch E-ink GDEM0213B74 CH9102") |
 | JST 1.25mm 2pin 603450 3.7V 1200mAh Li-Polymer Li-ion Battery                                     | Battery (Optionnal)                                         | [Aliexpress](https://www.aliexpress.com/item/1005008650516897.html "JST 1.25mm 2pin 603450") |
-| M3 6mm, Screw Allen flat head screw, x2 (Pack of 50pcs)                                           | Screw with flat head to stay flush with the case            | [Aliexpress](https://www.aliexpress.com/item/1005008650516897.html "M3 50pcs, 6mm") |
-| M6 Brass Heat Insert x2                                                                           | Insert to screw the back plate (Soldering iron required)    | [Aliexpress](https://www.aliexpress.com/item/1005008650516897.html "Length 4mm 50pcs, M6(OD 8mm)") |
+| M3 6mm, Screw Allen flat head screw, x2 (Pack of 50pcs)                                           | Screw with flat head to stay flush with the case            | [Aliexpress](https://www.aliexpress.com/item/1005005070119421.html "M3 50pcs, 6mm") |
+| M3 6mm Brass Heat Insert x2                                                                       | Insert to screw the back plate (Soldering iron required)    | [Aliexpress](https://www.aliexpress.com/item/1005007763755345.html "Length 6mm, M3") |
 | Double sided tape (Square 30MMx30MM) Or any other variant                                         | To keep the battery from moving inside the case (Optionnal) | [Aliexpress](https://www.aliexpress.com/item/1005008041560314.html "Square 30MMx30MM") |
 
 3D Printed Case : [Makerworld](https://makerworld.com/en/models/1427537-lilygo-t5-2-13-3d-printed-case#profileId-1483837 "Lilygo T5 2.13\" 3d printed case") 
@@ -226,7 +227,20 @@ If nothing display on the screen after the flashing. Check those :
 - You have the right board.
 - You have the right display.
 - Nothing is connected. (Look at the Serial Log Box. If there's a message about Serial already in use, that mean something is connected to the board. Close every browse tab and replug the board.)
-- If you flashing the ESP32-S3 board (4inch version). Make sur you use the right usb port.
+- If you flashing the ESP32-S3 board (4inch version). Make sure you use the right usb port.
+
+---
+
+# AI Use
+
+I use AI in this project for this following step.
+* Start the project to make the display work
+* Display a sketch of the energy bar to understand how it work.
+* Helping with optimization to use less RAM and make the refresh quicker.
+* Helping cleaning up the code and make easier to read and understand. Basically Code reviewing and second idea.
+* The setup page/website. (The project was a personal project and i decide to make something easier for people to setup.)
+* Helping writing the docs on GitHub (Here).
+* Debugging
 
 ---
 
